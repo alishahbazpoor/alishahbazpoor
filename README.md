@@ -19,11 +19,10 @@ A passionate **Front-End Developer** dedicated to building responsive, pixel-per
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alishahbazpoor&theme=radical&hide_border=true" alt="Ali's Streak" />
-</div>
+### 🚀 Current Focus & Learning
+- 🔭 Working on enhancing modern responsive web designs & interactive UI components.
+- 🌱 Leveling up in **JavaScript (ES6+)**, **React.js**, and modern frontend architectures.
+- ⚡ Fun fact: Passionate about clean code, pixel-perfect layouts, and smooth animations.
 
 
 ---
