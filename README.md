@@ -21,10 +21,11 @@ A passionate **Front-End Developer** dedicated to building responsive, pixel-per
 
 ### 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alishahbazpoor&show_icons=true&theme=tokyonight&hide_border=true" alt="Ali's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alishahbazpoor&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=alishahbazpoor&show_icons=true&theme=radical&hide_border=true" alt="Ali's GitHub Stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alishahbazpoor&layout=compact&theme=radical&hide_border=true" alt="Top Languages" height="150" />
+</div>
+
 
 ---
 
